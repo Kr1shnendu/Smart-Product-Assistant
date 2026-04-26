@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 14",
+    "price": 70000,
+    "category": "smartphone",
+    "description": "Apple smartphone with A15 chip, 6.1-inch display, great camera."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "price": 65000,
+    "category": "smartphone",
+    "description": "Flagship Samsung phone with Snapdragon processor and AMOLED display."
+  },
+  {
+    "id": 3,
+    "name": "Dell XPS 13",
+    "price": 120000,
+    "category": "laptop",
+    "description": "Lightweight laptop with Intel i7, 16GB RAM, ideal for developers."
+  }
+]
